@@ -892,3 +892,5 @@ Network activity monitoring dashboard displaying network connections, destinatio
 Several Sysmon fields were stored within raw XML event data. Custom field extractions using Splunk `rex` were implemented to extract network-related fields for dashboard visualizations and analysis.
 
 ---
+
+Privacy note: Personal endpoint identifiers have been masked in screenshots and account attribution.
